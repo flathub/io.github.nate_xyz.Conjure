@@ -1,7 +1,7 @@
 {
     "app-id" : "io.github.nate_xyz.Conjure",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "49",
+    "runtime-version" : "51",
     "sdk" : "org.gnome.Sdk",
     "command" : "conjure",
     "finish-args" : [
@@ -13,17 +13,14 @@
     "cleanup" : [
         "/include",
         "/lib/pkgconfig",
-        "/man",
         "/share/doc",
-        "/share/gtk-doc",
         "/share/man",
-        "/share/pkgconfig",
         "*.la",
         "*.a"
     ],
     "modules" : [
         {
-            "name": "magick",
+            "name": "ImageMagick",
             "buildsystem": "autotools",
             "config-opts": [
                 "--with-rsvg=yes"
@@ -31,8 +28,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://imagemagick.org/archive/releases/ImageMagick-7.1.1-47.tar.xz",
-                    "sha256": "2396cd3c4237cfbc09a89d31d1cee157ee11fbc8ec1e540530e10175cb707160"
+                    "url": "https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-37.tar.gz",
+                    "sha256": "197726f9d5834a74efcf31846edcada92ff9a939045916c1a2b267d5830fadb0"
                 }
             ]
         },
